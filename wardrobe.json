@@ -1,7 +1,7 @@
 {
   "title": "Wardrobe Inspiration",
   "type": "Custom storage",
-  "image": "assets/project-wardrobe.jpg",
+  "image": "/project-wardrobe.jpg",
   "sample": true,
   "published": true
 }

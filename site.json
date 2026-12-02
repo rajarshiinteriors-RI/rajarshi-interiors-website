@@ -1,39 +1,77 @@
 {
   "brand": "Rajarshi Interiors",
-  "tagline": "Interior Design Studio",
-  "description": "Thoughtfully designed interiors, crafted around the way you live.",
+  "tagline": "Premium Luxury, Within Reach",
+  "description": "Premium interior design with thoughtful planning, quality craftsmanship and flexible options for your budget.",
+  "seo_title": "Premium Interior Design Across Andhra Pradesh & Telangana",
+  "hero_heading": "Luxury that feels like you.\nDesigned for living.",
+  "about_heading": "Beautiful living begins with intention.",
+  "about_text": "Every home tells a story. At Rajarshi Interiors, we bring that story to life through considered design, practical planning and quality craftsmanship.",
+  "positioning_text": "Choose the look you love and the finish that fits your budget. We help you explore options without compromising on thoughtful design.",
+  "coverage": "Serving Andhra Pradesh & Telangana | Based in Vijayawada, Andhra Pradesh, India",
+  "service_regions": [
+    "Andhra Pradesh",
+    "Telangana"
+  ],
   "phone": "+919059926474",
   "whatsapp": "+919059926474",
   "email": "rajarshiinteriors@gmail.com",
-  "city": "Rajarshiinteriors, Vijayawada, Andhra Pradesh, India.",
-  "instagram": "rajarshi_interiors",
+  "city": "Vijayawada, Andhra Pradesh, India",
+  "instagram": "https://www.instagram.com/rajarshi_interiors/",
+  "logo_image": "/rajarshi-logo.jpg",
   "hero_image": "/media/WhatsApp Image 2026-11-24 at 17.16.48 (1).jpeg",
   "about_image": "/media/WhatsApp Image 2026-11-24 at 16.42.38.jpeg",
   "services": [
     {
       "number": "01",
       "title": "Complete Home Interiors",
-      "description": "Considered spaces with a seamless design language, from first concept to final detail."
+      "description": "Coordinated interiors for apartments, villas and independent homes, thoughtfully planned around your lifestyle and budget."
     },
     {
       "number": "02",
       "title": "Modular Kitchens",
-      "description": "Beautifully practical kitchens tailored to your daily rituals and preferences."
+      "description": "Practical, elegant kitchens with considered storage, durable finishes and options across material and hardware ranges."
     },
     {
       "number": "03",
       "title": "Wardrobes & Storage",
-      "description": "Elegant, efficient storage that feels like a natural part of your home."
+      "description": "Made-to-measure wardrobes and smart storage that balance everyday convenience with a refined finish."
     },
     {
       "number": "04",
-      "title": "Living & TV Units",
-      "description": "Statement living spaces with carefully selected finishes and proportions."
+      "title": "Living Rooms & TV Units",
+      "description": "Welcoming living spaces, custom TV units and furniture designed to bring the room together."
     },
     {
       "number": "05",
-      "title": "Roofing",
-      "description": "Roof are skies"
+      "title": "Ceilings & Lighting",
+      "description": "False ceilings and layered lighting plans that add warmth, depth and function to your interiors."
+    },
+    {
+      "number": "06",
+      "title": "Custom Furniture & Finishes",
+      "description": "Furniture, curtains, laminates and finishing details selected to suit your design direction and investment."
+    }
+  ],
+  "process": [
+    {
+      "number": "01",
+      "title": "Consultation & Understanding",
+      "description": "We listen to your requirements, lifestyle, site details and preferred investment range."
+    },
+    {
+      "number": "02",
+      "title": "Design & Planning",
+      "description": "We develop a design direction, space plan and material options for your review."
+    },
+    {
+      "number": "03",
+      "title": "Estimate & Material Selection",
+      "description": "We explain specifications and options so you can make informed budget decisions."
+    },
+    {
+      "number": "04",
+      "title": "Execution & Handover",
+      "description": "Work is coordinated around the agreed scope, selections and project schedule."
     }
   ]
 }
