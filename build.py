@@ -1,34 +1,33 @@
-
 #!/usr/bin/env python3
-"""Build Rajarshi Interiors website data."""
-
+"""Build website data from Pages CMS JSON content."""
 import json
 from pathlib import Path
 
-root = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parent
+site = json.loads((ROOT / "site.json").read_text(encoding="utf-8"))
 
-site = json.loads(
-    (root / "site.json").read_text(encoding="utf-8")
-)
-
+# Keep the three original starter gallery entries, then include every CMS project.
 projects = []
-
-for filename in ["kitchen.json", "living.json", "wardrobe.json"]:
-    file = root / filename
-    if file.exists():
-        item = json.loads(file.read_text(encoding="utf-8"))
+for filename in ("kitchen.json", "living.json", "wardrobe.json"):
+    path = ROOT / filename
+    if path.exists():
+        item = json.loads(path.read_text(encoding="utf-8"))
         if item.get("published", True):
             projects.append(item)
 
-site["projects"] = projects
+cms_projects = ROOT / "content" / "projects"
+if cms_projects.exists():
+    for path in sorted(cms_projects.glob("*.json")):
+        item = json.loads(path.read_text(encoding="utf-8"))
+        if item.get("published", True):
+            projects.append(item)
 
-payload = json.dumps(
-    site, ensure_ascii=False
-).replace("<", "\\u003c").replace(">", "\\u003e").replace("&", "\\u0026")
-
-(root / "site-data.js").write_text(
-    "window.SITE = " + payload + ";\n",
-    encoding="utf-8"
+site["projects"] = sorted(
+    projects,
+    key=lambda item: (int(item.get("order", 999)), item.get("title", "").lower())
 )
 
-print(f"Built {len(projects)} project entries")
+payload = json.dumps(site, ensure_ascii=False)
+payload = payload.replace("<", "\\u003c").replace(">", "\\u003e").replace("&", "\\u0026")
+(ROOT / "site-data.js").write_text("window.SITE = " + payload + ";\n", encoding="utf-8")
+print(f"Built {len(site['projects'])} published project entries")

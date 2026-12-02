@@ -1,6 +1,8 @@
 media:
   input: media
   output: /media
+  rename: safe
+  extensions: [jpg, jpeg, png, webp]
 
 content:
   - name: website
@@ -8,149 +10,67 @@ content:
     type: file
     path: site.json
     fields:
-      - name: brand
-        label: Business Name
-        type: string
-      - name: tagline
-        label: Brand Tagline
-        type: string
-      - name: description
-        label: Homepage Description
-        type: text
-      - name: seo_title
-        label: SEO Page Title
-        type: string
-      - name: hero_heading
-        label: Homepage Main Heading
-        type: text
-      - name: hero_image
-        label: Homepage Hero Image
-        type: image
-      - name: logo_image
-        label: Brand Logo
-        type: image
-      - name: about_heading
-        label: About Us Heading
-        type: string
-      - name: about_text
-        label: About Us Description
-        type: text
-      - name: positioning_text
-        label: Premium And Affordable Positioning
-        type: text
-      - name: about_image
-        label: About Us Image
-        type: image
-      - name: coverage
-        label: Service Coverage
-        type: string
+      - { name: brand, label: Business Name, type: string, required: true }
+      - { name: tagline, label: Brand Tagline, type: string }
+      - { name: description, label: Homepage Description, type: text }
+      - { name: seo_title, label: SEO Page Title, type: string }
+      - { name: hero_heading, label: Homepage Main Heading, type: text }
+      - { name: hero_image, label: Homepage Hero Image, type: image }
+      - { name: logo_image, label: Brand Logo, type: image }
+      - { name: about_heading, label: About Us Heading, type: string }
+      - { name: about_text, label: About Us Description, type: text }
+      - { name: positioning_text, label: Premium And Affordable Positioning, type: text }
+      - { name: about_image, label: About Us Image, type: image }
+      - { name: coverage, label: Service Coverage, type: string }
       - name: service_regions
         label: States Served
         type: string
         list: true
-      - name: phone
-        label: Phone Number
-        type: string
-      - name: whatsapp
-        label: WhatsApp Number (country code + number)
-        type: string
-      - name: email
-        label: Enquiry Email
-        type: string
-      - name: city
-        label: Base Location
-        type: string
-      - name: instagram
-        label: Instagram Profile URL
-        type: string
+      - { name: phone, label: Phone Number, type: string }
+      - { name: whatsapp, label: WhatsApp Number With Country Code, type: string }
+      - { name: email, label: Enquiry Email, type: string }
+      - { name: city, label: Base Location, type: string }
+      - { name: instagram, label: Instagram Profile URL, type: string }
       - name: services
         label: Services
         type: object
         list: true
         fields:
-          - name: number
-            label: Display Number
-            type: string
-          - name: title
-            label: Service Name
-            type: string
-          - name: description
-            label: Service Description
-            type: text
+          - { name: number, label: Display Number, type: string }
+          - { name: title, label: Service Name, type: string, required: true }
+          - { name: description, label: Service Description, type: text }
       - name: process
         label: Our Process
         type: object
         list: true
         fields:
-          - name: number
-            label: Step Number
-            type: string
-          - name: title
-            label: Step Title
-            type: string
-          - name: description
-            label: Step Description
-            type: text
+          - { name: number, label: Step Number, type: string }
+          - { name: title, label: Step Title, type: string, required: true }
+          - { name: description, label: Step Description, type: text }
 
-  - name: kitchen
-    label: Kitchen Project / Inspiration
-    type: file
-    path: kitchen.json
+  - name: projects
+    label: Project Gallery
+    type: collection
+    path: content/projects
+    format: json
+    filename: "{primary}.json"
+    view:
+      fields: [title, type, published]
+      primary: title
     fields:
-      - name: title
-        label: Project Title
-        type: string
-      - name: type
-        label: Category
-        type: string
-      - name: image
-        label: Project Image
+      - { name: title, label: Project Title, type: string, required: true }
+      - { name: type, label: Project Category, type: string }
+      - { name: location, label: Project Location, type: string }
+      - { name: description, label: Project Description, type: text }
+      - { name: image, label: Main Project Image, type: image, required: true }
+      - name: gallery
+        label: Additional Project Photos
         type: image
-      - name: sample
-        label: Sample Inspiration Image (not a completed project)
-        type: boolean
-      - name: published
-        label: Show on Website
-        type: boolean
+        list: true
+      - { name: sample, label: Inspiration Image (Not Completed Work), type: boolean }
+      - { name: order, label: Display Order, type: number }
+      - { name: published, label: Show On Website, type: boolean }
 
-  - name: living
-    label: Living Room Project / Inspiration
-    type: file
-    path: living.json
-    fields:
-      - name: title
-        label: Project Title
-        type: string
-      - name: type
-        label: Category
-        type: string
-      - name: image
-        label: Project Image
-        type: image
-      - name: sample
-        label: Sample Inspiration Image (not a completed project)
-        type: boolean
-      - name: published
-        label: Show on Website
-        type: boolean
-
-  - name: wardrobe
-    label: Wardrobe Project / Inspiration
-    type: file
-    path: wardrobe.json
-    fields:
-      - name: title
-        label: Project Title
-        type: string
-      - name: type
-        label: Category
-        type: string
-      - name: image
-        label: Project Image
-        type: image
-      - name: sample
-        label: Sample Inspiration Image (not a completed project)
-        type: boolean
-      - name: published
-        label: Show on Website
-        type: boolean
+settings:
+  content:
+    merge: true
