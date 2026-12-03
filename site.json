@@ -52,26 +52,5 @@
       "description": "Furniture, curtains, laminates and finishing details selected to suit your design direction and investment."
     }
   ],
-  "process": [
-    {
-      "number": "01",
-      "title": "Consultation & Understanding",
-      "description": "We listen to your requirements, lifestyle, site details and preferred investment range."
-    },
-    {
-      "number": "02",
-      "title": "Design & Planning",
-      "description": "We develop a design direction, space plan and material options for your review."
-    },
-    {
-      "number": "03",
-      "title": "Estimate & Material Selection",
-      "description": "We explain specifications and options so you can make informed budget decisions."
-    },
-    {
-      "number": "04",
-      "title": "Execution & Handover",
-      "description": "Work is coordinated around the agreed scope, selections and project schedule."
-    }
-  ]
+  "process": []
 }
