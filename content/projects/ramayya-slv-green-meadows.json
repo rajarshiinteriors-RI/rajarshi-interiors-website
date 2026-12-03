@@ -1,7 +1,7 @@
 {
   "title": "Ramayya (SLV Green Meadows)",
   "type": "Premium Villa",
-  "location": "Vijayawada",
+  "location": "Ramavarapadu - Vijayawada",
   "description": "Every dream home deserves a thoughtful design and a team that understands its vision.\n\nSLV Green Meadows, Vijayawada, is a special residential villa project successfully delivered by \"Rajarshi Interiors\". Our journey began when our clients approached our interior design studio with trust and confidence, looking for a team that could understand their lifestyle, preferences and expectations.\n\nUnderstanding their appreciation for traditional aesthetics alongside modern comforts, we developed a contemporary design approach that brings together the elegance of modern interiors and the timeless charm of traditional design.\n\nOur primary focus was to understand the client's requirements, carefully evaluate the project scope and work within the planned budget to deliver a design solution that aligned with their expectations.\n\nThrough detailed planning, effective coordination and dedicated execution, our team successfully completed the project within the committed timeline.",
   "image": "/media/partition-final.png",
   "gallery": [
@@ -14,6 +14,6 @@
     "/media/ff-crockery-opt.png",
     "/media/puja-door.png"
   ],
-  "sample": false,
+  "sample": true,
   "published": true
 }
