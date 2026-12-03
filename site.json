@@ -52,5 +52,36 @@
       "description": "Furniture, curtains, laminates and finishing details selected to suit your design direction and investment."
     }
   ],
-  "process": []
+  "process": [
+    {
+      "number": "01",
+      "title": "Consultation & Requirements",
+      "description": "We understand your lifestyle, design preferences, functional requirements and budget to establish a clear vision for your home."
+    },
+    {
+      "number": "02",
+      "title": "Site Visit & Space Planning",
+      "description": "We assess site conditions, take measurements and develop practical layouts that maximise space and functionality."
+    },
+    {
+      "number": "03",
+      "title": "Concept & Design Development",
+      "description": "We develop personalised design concepts, colour palettes, material selections and visual presentations based on your requirements."
+    },
+    {
+      "number": "04",
+      "title": "Material Selection & Costing",
+      "description": "We finalise materials, finishes, hardware, detailed quotations and execution timelines with your approval before commencing work."
+    },
+    {
+      "number": "05",
+      "title": "Production & Site Execution",
+      "description": "Our team coordinates manufacturing, installation and on-site activities with regular quality checks and progress updates."
+    },
+    {
+      "number": "06",
+      "title": "Quality Check & Handover",
+      "description": "We conduct final inspections, address finishing requirements and hand over your completed interiors."
+    }
+  ]
 }
