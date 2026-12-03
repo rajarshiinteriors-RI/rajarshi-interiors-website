@@ -64,4 +64,11 @@ site["projects"] = sorted(
 payload = json.dumps(site, ensure_ascii=False)
 payload = payload.replace("<", "\\u003c").replace(">", "\\u003e").replace("&", "\\u0026")
 (ROOT / "site-data.js").write_text("window.SITE = " + payload + ";\n", encoding="utf-8")
-print(f"Built {len(site['projects'])} published project entries")
+import hashlib
+version = hashlib.sha256(payload.encode("utf-8")).hexdigest()[:16]
+html_path = ROOT / "index.html"
+html = html_path.read_text(encoding="utf-8")
+import re
+html = re.sub(r'src="site-data\.js(?:\?v=[^"]*)?"', f'src="site-data.js?v={version}"', html)
+html_path.write_text(html, encoding="utf-8")
+print(f"Built {len(site['projects'])} published project entries; data version {version}")
